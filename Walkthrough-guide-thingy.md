@@ -18,7 +18,7 @@ Quirp Condensates are the next required crating ingredient AND they also work as
 <br>
 Power generation can now come into play: craft a Quirp Scatterer and feed it Condensates for easy energy! You can feed it Quirps as well but they only refund the exact amount of energy needed to produce them so it's just a waste of time.
 
-## The Midgame
+## The midgame
 Next big item we'll need: **Zots**. These are required to craft **Daxis** (the end game objective of the Addon) but take some time to "mature": they in fact need to be charged in a **Zot Overloader**, which will add 1 to their charge for every 1 Quirp of the same spin (or 16 of the same spin if the Quirp spin and the Zot spin don't match) consumed as input.
 <br>
 <br>
