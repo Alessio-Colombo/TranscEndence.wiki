@@ -28,7 +28,7 @@ In order to craft them we'll need to go through **Untable Ingots** and slowly tu
 **WARNING: Unstable Ingots WILL EXPLODE if held for more than a few instants and they will INSTANTLY KILL you when they do. Not only that: if you have any Unstable Ingot in your inventory when one of them explodes, NONE will drop. You should either be very quick or (way better!) use cargo to move them around.**
 
 ## Utils
-When charging up Zots a lot of Quirps are gonna go bye bye, especially if the spin doesn't match. This is where **Polarizers** come in! Remember the purple slot in the Oscillator? Put a Polarizer in it and the chance to get Quirps of the same type will increase to 40%(\*) each - while the other two types will go down to 10% each. This way you can get a lot more Quirps of the spin you need!
+When charging up Zots a lot of Quirps are gonna go bye bye, especially if the spin doesn't match. This is where **Polarizers** come in! Remember the purple slot in the Oscillator? Put a Polarizer in it and the chance to get Quirps of the same type will increase to 40%(\*) each while the other two types will go down to 10% each. This way you can get a lot more Quirps of the spin you need!
 <br>
 <br>
 Another good way to use up leftovers or convert Quirps to the type you want is using the **Quirp Cycler**: this will rotate the spin of whatever Quirp you put in by 90 degrees clockwise. It can be useful when RNG hasn't been friendly or to focus on charging a particular Zot.
@@ -38,9 +38,18 @@ Another good way to use up leftovers or convert Quirps to the type you want is u
 (\*) _This chance is configurable so depending on the server you're on it may have been changed_
 
 ## Endgame
-Craft dem Daxis! Simply right click one to apply its effects until death. The potion effect will always be level 1 BUT it can be overridden: applying a higher level effect will work fine and only stay for the correct amount of time (thought unfortunately it will still show **:**) and your previous level 1 effect will take over once this extra one runs out.
+Craft dem Daxis! Simply right click one to apply its effects until death. The potion effect varies in level AND it can be overridden: applying a higher level effect will work fine and only stay for the correct amount of time (though unfortunately it will still show \*\*:\*\*) and your previous effect will take over once this extra one runs out.
 <br>
 <br>
-**WARNINGS:**
-- **Holding a stack of Daxis and right clicking will consume them ALL! You only need one of each type anyways, their effect doesn't stack if you activate multiple of the same type;**
-- **Drinking milk WILL remove all Daxi effects so be careful!**
+Drinking milk WILL NOT remove Daxi effects but death WILL! On death you are given back 8 Stable Blocks meaning you only need 1 extra Nether Star to craft each Daxi you had activated (but you'll still need to charge the Zots).
+<br>
+<br>
+**WARNING:**
+- **Holding a stack of Daxis and right clicking will consume them ALL! You only need one of each type anyways, their effect doesn't stack if you activate multiple of the same type.**
+
+#### Effects level summary:
+- (S) - Strength 3
+- (A) - Absorption 5
+- (F) - Resistance 4
+- (H) - Saturation
+- (R) - Regeneration 2
